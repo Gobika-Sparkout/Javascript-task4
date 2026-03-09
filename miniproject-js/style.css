@@ -1,0 +1,24 @@
+.pwd-container{
+    position:relative;
+    width:200px;
+}
+
+.pwd-container input{
+   position: absolute;
+}
+.pwd-container svg{
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translate(35px,-8px);
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+#successmsg{
+    color: green;
+    font-weight:bold;
+    display:block;
+    margin:10px;
+}
